@@ -1,0 +1,4 @@
+Hello, this is a sample text file.
+We are practicing file handling in Python.
+This is the third line of the file.
+This line is appended to the file.
