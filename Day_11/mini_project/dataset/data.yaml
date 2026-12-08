@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 9
+names: ['- annotate- and create datasets', '- export- train- and deploy computer vision models', 'Car modes - v1606 2023-12-08 11-31pm', 'bus', 'car', 'motorcycle', 'pickup-truck', 'semi-trailer', 'van']
+
+roboflow:
+  workspace: tokyo-fjwy4
+  project: vehicle-detection-wvcx6-nvud7
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/tokyo-fjwy4/vehicle-detection-wvcx6-nvud7/dataset/2

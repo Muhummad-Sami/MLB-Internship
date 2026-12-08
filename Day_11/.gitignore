@@ -1,0 +1,17 @@
+# Python environments
+myvenv/
+venv/
+__pycache__/
+
+# YOLO generated files
+runs/
+**/runs/
+
+# Model weights
+*.pt
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Temporary files
+*.pyc
