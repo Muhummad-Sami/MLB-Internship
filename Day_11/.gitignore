@@ -1,17 +1,19 @@
+
 # Python environments
 myvenv/
 venv/
 __pycache__/
-
-# YOLO generated files
-runs/
-**/runs/
+*.pyc
 
 # Model weights
 *.pt
+weights/
 
-# Jupyter checkpoints
+# Gradio cache
+.gradio/
+
+# YOLO temporary outputs
+**/runs/
+
+# Jupyter temporary files
 .ipynb_checkpoints/
-
-# Temporary files
-*.pyc
