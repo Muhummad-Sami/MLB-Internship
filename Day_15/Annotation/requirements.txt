@@ -1,6 +1,0 @@
-# For both Linux and Windows:  pip install -r requirements.txt
-#
-# Manual annotation only: no model, GPU, torch or YOLO needed.
-PySide6>=6.6
-opencv-python>=4.8   # only for viewer.py (read-only annotation viewer)
-numpy>=1.24          # only for viewer.py
