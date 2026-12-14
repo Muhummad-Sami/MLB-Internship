@@ -1,0 +1,7 @@
+# For the annotation app (main.py): on the interns' / annotators' systems.
+# No need to install by hand: start_annotator.bat (Windows) / start_annotator.sh (Linux)
+# install all of this themselves on the first run.
+#
+# The app only uses QtCore / QtGui / QtWidgets, which are in PySide6-Essentials.
+# The full "PySide6" (~250 MB with Addons) is not needed. No GPU, torch or YOLO needed either.
+PySide6-Essentials>=6.6
